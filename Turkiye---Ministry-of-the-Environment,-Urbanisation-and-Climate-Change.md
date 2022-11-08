@@ -14,10 +14,10 @@ The Türkiye Cumhuriyeti Çevre, Şehircilik ve İklim Değişikliği Bakanlığ
 
 
 ## Pollutants 
-mostly µg/m3 from what Ive seen
+mostly µg/m3 
 * SO2- 
 * NO2 - 
-* CO - 
+* CO - mg/m3
 * O3 - 
 * PM10 - 
 * PM25 - 
