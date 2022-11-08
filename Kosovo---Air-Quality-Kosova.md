@@ -1,6 +1,6 @@
 ## Overview
 
-Kosovo adapter hasn't updated since 2020. New site:
+New site:
 https://airqualitykosova.rks-gov.net/en/ 
 <img width="1244" alt="Screen Shot 2022-11-08 at 2 19 46 PM" src="https://user-images.githubusercontent.com/67290377/200677942-3c794f97-e643-4df0-84df-ec13415f4115.png">
 
