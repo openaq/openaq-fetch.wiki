@@ -22,8 +22,6 @@
 ## URL
 https://soramame-env-go-jp.translate.goog/apiManual?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp
 
-![site screenshot](./images/japanair1.png)
-
 ### api manual
 https://soramame.env.go.jp/apiManual/apiPage3/api-3-2-1#api-3-1-2
 
