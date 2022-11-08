@@ -47,10 +47,5 @@ https://sim.csb.gov.tr/Services/GetAirQualityStations?type=0
 
 
 Notes:
-* returns lat,lng as WKT
-
-
-
-
-## Locations endpoints
+* returns lat, lng as Well Known Text
 
