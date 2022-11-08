@@ -34,7 +34,7 @@ mostly µg/m3
 
 ## URL
 
-THe map seems to be fed by a this endpoint via an HTTP POST request.
+The map seems to be fed by a this endpoint via an HTTP POST request.
 
 https://sim.csb.gov.tr/SERVICES/airquality
 
