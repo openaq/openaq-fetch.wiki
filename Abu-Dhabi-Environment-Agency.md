@@ -6,7 +6,7 @@
     * PM10 mass (µg/m³)
     * SO₂ mass (µg/m³)
     * NO₂ mass (µg/m³)
-    * CO mass (µg/m³)
+    * CO mass (mg/m³)
     * TSP (Total suspended particles) mass (µg/m³)
     * Pb (Lead) (µg/m³)   
 
