@@ -14,9 +14,9 @@ Daylight Saving Time
 
 ## Checklist 
 
-- [ ] Provides raw values
-- [ ] Provides latitude and longitude values for locations
-- [ ] Provides locations list 
+- [x] Provides raw values
+- [x] Provides latitude and longitude values for locations
+- [x] Provides locations list 
 
 ## Pollutants
 - PM10 ug/m3
@@ -25,14 +25,6 @@ Daylight Saving Time
 - O3 ug/m3
 - SO2 ug/m3
 - CO mg/m3
-
-## url
-![]()
-
-## Locations list
-
-
-
 
 ## Locations endpoints
 https://airqualitykosova.rks-gov.net/dataservices/chart/AQStations/all?lang=en 
