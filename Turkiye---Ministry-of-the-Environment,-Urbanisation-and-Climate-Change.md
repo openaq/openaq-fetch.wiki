@@ -1,7 +1,10 @@
 
 ## Overview
 
-The Türkiye Cumhuriyeti Çevre, Şehircilik ve İklim Değişikliği Bakanlığı (Ministry of Environment, Urbanisation and Climate Change) site provides a map with AQ values fed by an API. 
+### TimeZone
+UTC +3
+
+The Türkiye Cumhuriyeti Çevre, Şehircilik ve İklim Değişikliği Bakanlığı (Ministry of Environment, Urbanization and Climate Change) site provides a map with AQ values fed by an API. 
 
 - Frequency: once an hour, on the hour
 
