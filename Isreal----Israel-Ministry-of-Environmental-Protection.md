@@ -26,20 +26,20 @@ Every 15 minutes
 
 
 ## Parameters & units
-- NO2 ppb
-- SO2 ppb
-- o3 ppb
-- co ppm
-- NOX ppb
-- NO ppb
-- PM10 µg/m³
-- PM2.5 µg/m³
-- WS m/s
-- WD deg
-- ITemp °C
-- Rain mm
-- Temp °C
-- RH %
-- Benzene ppb
-- Filter? %
-- StWd? deg
+- NO2, ppb
+- SO2, ppb
+- O3, ppb
+- CO, ppm
+- NOX, ppb
+- NO, ppb
+- PM10, µg/m³
+- PM2.5, µg/m³
+- WS, m/s
+- WD, deg
+- ITemp, °C
+- Rain, mm
+- Temp, °C
+- RH, %
+- Benzene, ppb
+- Filter?, %
+- StWd?, deg
