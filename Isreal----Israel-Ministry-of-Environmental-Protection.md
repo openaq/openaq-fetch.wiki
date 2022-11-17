@@ -10,7 +10,7 @@ Every 15 minutes
 - [x] Provides raw values
 - [x] Provide lat, lng values for locations
 - [x] provides locations list 
-- [x] Translate locations list?
+- [ ] Translate locations list?
 
 ## URL
 [source](https://www.svivaaqm.net/)
