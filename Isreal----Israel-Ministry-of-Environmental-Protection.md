@@ -17,9 +17,19 @@ Every 15 minutes
 [data](https://api.svivaaqm.net/v1/envista/)
 
 ## Parameters
-- no2
-- so2
+- NO2
+- SO2
 - o3
-- nox
-- no
-- pm10
+- NOX
+- NO
+- PM10
+- PM2.5
+- WS
+- WD
+- ITemp
+- Rain
+- Temp
+- RH
+- Benzene
+- Filter?
+- StWd?
