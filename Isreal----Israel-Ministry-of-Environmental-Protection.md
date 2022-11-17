@@ -15,6 +15,11 @@ Every 15 minutes
 ## URL
 - [source](https://www.svivaaqm.net/)
 - [data](https://api.svivaaqm.net/v1/envista/)
+- [latest-eg](https://api.svivaaqm.net/v1/envista/regions/7/index/latest)
+- [stations](https://api.svivaaqm.net/v1/envista/manual/stations)
+- [regions(https://api.svivaaqm.net/v1/envista/regions)
+
+
 
 ## Parameters
 - NO2
