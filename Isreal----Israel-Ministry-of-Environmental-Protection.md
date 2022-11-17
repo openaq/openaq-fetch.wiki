@@ -17,7 +17,7 @@ Every 15 minutes
 - [data](https://api.svivaaqm.net/v1/envista/)
 - [latest-eg](https://api.svivaaqm.net/v1/envista/regions/7/index/latest)
 - [stations](https://api.svivaaqm.net/v1/envista/manual/stations)
-- [regions(https://api.svivaaqm.net/v1/envista/regions)
+- [regions](https://api.svivaaqm.net/v1/envista/regions)
 
 
 
