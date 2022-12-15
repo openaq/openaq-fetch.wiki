@@ -16,10 +16,10 @@ Historical data access: limited to past 24 hours
 - co ppm
 
 ## Data urls
-[swagger docs](https://data.epa.gov.tw/swagger/en/) *needs API Key*
-[station coords and IDs](https://data.epa.gov.tw/api/v2/aqx_p_07?${<your-api-key>})
-[hourly data](https://data.epa.gov.tw/api/v2/aqx_p_13?${<your-api-key>})
-[station map](https://airtw.epa.gov.tw/CHT/EnvMonitoring/Central/article_station.aspx)
+- [swagger docs](https://data.epa.gov.tw/swagger/en/) *needs API Key*
+- [station coords and IDs](https://data.epa.gov.tw/api/v2/aqx_p_07?${<your-api-key>})
+- [hourly data](https://data.epa.gov.tw/api/v2/aqx_p_13?${<your-api-key>})
+- [station map](https://airtw.epa.gov.tw/CHT/EnvMonitoring/Central/article_station.aspx)
 
 ## Issue reference
 #763
