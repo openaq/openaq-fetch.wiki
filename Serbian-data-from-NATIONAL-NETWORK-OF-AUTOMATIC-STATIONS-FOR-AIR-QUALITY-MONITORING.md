@@ -24,5 +24,4 @@
 
 ## Timezone
 - UTC+1 Standard Time
-- UTC+2 Daylight Saving Time
 - zone: 'Europe/Belgrade'
