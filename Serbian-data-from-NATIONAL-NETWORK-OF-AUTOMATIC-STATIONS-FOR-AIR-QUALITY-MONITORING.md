@@ -7,7 +7,7 @@
 <img width="1142" alt="Screenshot 2023-02-16 at 9 19 44 AM" src="https://user-images.githubusercontent.com/67290377/219426017-b9a2390a-2f74-4012-b80b-f837f0aa3a22.png">
 
 - Frequency: once an hour, on the hour
-
+- Stations: 68 
 ## Checklist 
 
 - [x] Provides raw values
