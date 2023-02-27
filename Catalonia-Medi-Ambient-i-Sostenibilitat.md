@@ -6,6 +6,7 @@ Catalonia Environment and Sustainability Air Quality [Map](https://mediambient.g
 [Data Source](https://analisi.transparenciacatalunya.cat/resource/tasf-thgu.json)
 
 - Frequency: once an hour, on the hour
+- Stations: 59
 
 ## Checklist 
 
