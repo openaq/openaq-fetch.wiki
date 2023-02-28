@@ -12,7 +12,7 @@ ORSZAGOS METEOROLOGIAI SZOLGALAT -> https://legszennyezettseg.met.hu/en
 - pm10 µg/m³
 - pm2_5 µg/m³
 - so2 µg/m³
-- benzol (C₆H₆) µg/m³
+- benzene (C₆H₆) µg/m³
 
 ## Timezone
 - zone: 'Europe/Budapest'
