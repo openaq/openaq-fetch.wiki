@@ -1,6 +1,6 @@
 |Parameter (Portugues)| English |
 |--------------------|----------|
-'Radiação solar (W/m²)', solar radiation
+| Radiação solar (W/m²) | solar radiation |
   'Temperatura (°C)', temperature (C)
   'Pressão Atmosferica(HPa)', atmospheric pressure
   'Particulas inaláveis (MP10)',
