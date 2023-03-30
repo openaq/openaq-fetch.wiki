@@ -2,10 +2,17 @@
 ## URLs
 - https://jeap.rio.rj.gov.br/je-metinfosmac/portalV2/estacao
 ## Parameters
-Desired parameter are:
+Currently ingestible parameters are:
 - pm10
 - o3
 - co
+- no
+- nox
+- no2
+- so2 
+- pm25
+
+### All params available
 
 | Parameter (Portuguese)                         | English                                | Code  |
 |------------------------------------------------|----------------------------------------|-------|
