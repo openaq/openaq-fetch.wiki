@@ -4,6 +4,14 @@
 ## URLs
 > https://jeap.rio.rj.gov.br/je-metinfosmac/portalV2/estacao
 
+## Checklist 
+- [x] Provides raw values
+- [x] Provide lat,lng values for locations
+- [x] provides locations list 
+
+## Frequency
+> Hourly
+
 ## Parameters
 Currently ingestible parameters are:
 |parameter | unit |
@@ -41,3 +49,5 @@ Currently ingestible parameters are:
 | Hidrocarbonetos não metano (ppm)               | Non-methane hydrocarbons (ppm)         | HCNM  |
 | Hidrocarbonetos totais (ppm)                   | Total hydrocarbons (ppm)               | HCT   |
 
+### Notes
+> API takes ~20 seconds to resolve
