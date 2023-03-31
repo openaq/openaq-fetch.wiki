@@ -53,3 +53,5 @@ Currently ingestible parameters are:
 
 ### Notes
 > API takes ~20 seconds to resolve
+
+> I attempted to use the cert provided on the website, but did not see any extra functionality with the website or efficiency with the API.
