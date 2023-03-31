@@ -4,7 +4,8 @@
 
 ### URLs
 > API ->
-https://jeap.rio.rj.gov.br/je-metinfosmac/portalV2/estacao
+https://jeap.rio.rj.gov.br/je-metinfosmac/portalV2/estacao. 
+Website -> https://jeap.rio.rj.gov.br
 
 ### Checklist 
 - [x] Provides raw values
