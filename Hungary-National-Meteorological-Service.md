@@ -1,4 +1,6 @@
 # Overview
+## NOTICE
+*removed locations that were deemed duplicates of EEA data.*
 ## URLs
 Stations API -> https://legszennyezettseg.met.hu/api/terkep.  
 Measurements -> https://legszennyezettseg.met.hu/api/terkep/20  <- uses the station ID as slug.  
