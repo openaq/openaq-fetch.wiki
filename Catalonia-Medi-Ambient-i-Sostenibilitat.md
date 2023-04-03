@@ -1,6 +1,6 @@
 # Overview
 ## NOTICE
-*removed stations deemed to be duplicates in the adapter. NEEDS REVIEW if eea-direct is changed*
+*removed stations deemed to be duplicates in the adapter (catalonia.js). NEEDS REVIEW if eea-direct is changed*
 ## URL
 Catalonia Environment and Sustainability Air Quality [Map](https://mediambient.gencat.cat/ca/05_ambits_dactuacio/atmosfera/qualitat_de_laire/vols-saber-que-respires/visor-de-dades/)
 <img width="1174" alt="Screenshot 2023-02-16 at 11 49 25 AM" src="https://user-images.githubusercontent.com/67290377/219459650-c02c3f11-73cd-495d-8966-a8ca6ba84110.png">
