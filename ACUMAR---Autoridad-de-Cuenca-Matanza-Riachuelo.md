@@ -43,3 +43,9 @@ The reference grade air quality stations are:
 
 * EMC I Dock Sud - http://jmb.acumar.gov.ar/calidad/contaminantes.php
 * EMC II La Matanza - http://jmb.acumar.gov.ar/calidad/contaminantesEmcII.php
+
+The site does not provide coordinates within the web pages but we have been provided with coordinate information for the two stations:
+
+EMC I Dock Sud - 34°40'2,55" S  58°19'45,23" W
+EMC II La Matanza - 34°52'59.43"S  58°40'57.15"W
+
