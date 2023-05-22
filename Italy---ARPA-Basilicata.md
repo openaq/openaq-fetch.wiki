@@ -4,7 +4,27 @@ https://monitoraggio.arpab.it/
 ![](file:///Users/openaq/Desktop/Screenshot%202023-02-27%20at%203.53.33%20PM.png)
 
 ## Translations
-*a lot of terms to translate*
+*these are the parameters we want*
+```js
+let translations = {
+  'PM2.5, particolato_val': 'pm25',
+  'PM10, particolato_val': 'pm10',
+  'PM10, particulate material fr': 'pm10',
+  'Monossido di carbonio': 'co', 
+  'Monossido di carbonio_val': 'co',
+  'SO2, biossido di zolfo': 'so2', 
+  'SO2, biossido di zolfo_val': 'so2',
+  'NO2, biossido di azoto': 'no2', 
+  'NO2, biossido di azoto_val': 'no2',
+  'O3, ozono': 'o3', 
+  'O3, ozono_val': 'o3',
+  'NO, monossido di azoto': 'no', 
+  'NO, monossido di azoto_val': 'no',
+  'NOx, ossidi di azoto': 'nox', 
+  'NOx, nitrogen oxides_val': 'nox',
+};
+```
+----------
 ```js
 let allTranslations = {
   'Dissolved Oxygen': 'Dissolved Oxygen',
