@@ -6,6 +6,7 @@
 > Website
 https://monitoraggio.arpab.it/
 
+*links below won't work without bearer auth*
 > Stations
 https://arpabaegis.arpab.it/Datascape/v3/locations?category=All&basin_org_id&basin_id&region_id&province_id&station_id&filter_central_id&filter_id&_=${unixTime}
 
