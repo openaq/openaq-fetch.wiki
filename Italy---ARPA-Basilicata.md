@@ -3,8 +3,10 @@
 
 
 ## URLs
+> Website
 https://monitoraggio.arpab.it/
-![](file:///Users/openaq/Desktop/Screenshot%202023-02-27%20at%203.53.33%20PM.png)
+> Stations
+https://arpabaegis.arpab.it/Datascape/v3/locations?category=All&basin_org_id&basin_id&region_id&province_id&station_id&filter_central_id&filter_id&_=${unixTime}
 
 ## Translations
 *these are the parameters we want*
