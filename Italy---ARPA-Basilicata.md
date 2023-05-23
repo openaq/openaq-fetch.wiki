@@ -22,7 +22,7 @@ The stations url will get the stations ID, which can be used to grab data with t
 This source will not work without a bearer auth token, which we are getting with an instance of Puppeteer and passing that to the headers to fetch with `got`. Adapter usually takes 5-10 seconds to respond with measurements.
 
 ## Translations
-*these are the parameters we want*
+*these are the parameters we want, there are many more below if we expand our parameter set*
 ```js
 let translations = {
   'PM2.5, particolato_val': 'pm25',
