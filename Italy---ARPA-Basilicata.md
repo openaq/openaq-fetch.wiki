@@ -25,21 +25,23 @@ This source will not work without a bearer auth token, which we are getting with
 *these are the parameters we want, there are many more below if we expand our parameter set*
 ```js
 let translations = {
-  'PM2.5, particolato_val': 'pm25',
-  'PM10, particolato_val': 'pm10',
+  // other values are from the same locations the _val items seem to only report once a day
+  // 'PM2.5, particolato_val': 'pm25',
+  'PM2.5, materiale particolato f': 'pm25',
+  // 'PM10, particolato_val': 'pm10',
   'PM10, particulate material fr': 'pm10',
-  'Monossido di carbonio': 'co', 
-  'Monossido di carbonio_val': 'co',
-  'SO2, biossido di zolfo': 'so2', 
-  'SO2, biossido di zolfo_val': 'so2',
-  'NO2, biossido di azoto': 'no2', 
-  'NO2, biossido di azoto_val': 'no2',
-  'O3, ozono': 'o3', 
-  'O3, ozono_val': 'o3',
-  'NO, monossido di azoto': 'no', 
-  'NO, monossido di azoto_val': 'no',
-  'NOx, ossidi di azoto': 'nox', 
-  'NOx, nitrogen oxides_val': 'nox',
+  'Monossido di carbonio': 'co',
+  // 'Monossido di carbonio_val': 'co',
+  'SO2, biossido di zolfo': 'so2',
+  // 'SO2, biossido di zolfo_val': 'so2',
+  'NO2, biossido di azoto': 'no2',
+  // 'NO2, biossido di azoto_val': 'no2',
+  'O3, ozono': 'o3',
+  // 'O3, ozono_val': 'o3',
+  'NO, monossido di azoto': 'no',
+  // 'NO, monossido di azoto_val': 'no',
+  'NOx, ossidi di azoto': 'nox',
+  // 'NOx, nitrogen oxides_val': 'nox',
 };
 ```
 ----------
