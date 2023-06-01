@@ -19,7 +19,7 @@ https://arpabaegis.arpab.it/Datascape/v3/elements?station_id=${stationId}&longit
 `no, nox, no2, so2, o3, pm10, pm25`
 ## Notes
 The stations url will get the stations ID, which can be used to grab data with the data url.
-This source will not work without a bearer auth token, which we are getting with an instance of Puppeteer and passing that to the headers to fetch with `got`. Adapter usually takes 5-10 seconds to respond with measurements.
+This source will not work without a bearer auth token, which we are getting with an instance of Puppeteer and passing that to the headers to fetch with `got`. Adapter usually takes 10-20 seconds to respond with measurements.
 
 ## Translations
 *these are the parameters we want, there are many more below if we expand our parameter set*
@@ -172,3 +172,5 @@ let allTranslations = {
   'Ossigeno disciolto BEC': 'Dissolved oxygen BEC',
 };
 ```
+### Notes
+*Used Puppeteer to get the Bearer Auth for fetch headers*
