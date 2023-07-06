@@ -7,7 +7,7 @@ one station - https://airquality.des.qld.gov.au/v1/stations/PROS/parameters/131/
 
 xml - https://apps.des.qld.gov.au/air-quality/xml/feed.php?category=1&region=ALL
 
-> note:
+> notes
 
 **The old adapter uses the `xml` endpoint and is getting spotty data and missing station(s)**
 
