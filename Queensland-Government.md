@@ -2,7 +2,9 @@
 ### URL
 
 stations - https://airquality.des.qld.gov.au/v1/stations
+
 one station - https://airquality.des.qld.gov.au/v1/stations/PROS/parameters/131/measurements?pagesize=1000&pagenumber=1
+
 xml - https://apps.des.qld.gov.au/air-quality/xml/feed.php?category=1&region=ALL
 
 ### Website
