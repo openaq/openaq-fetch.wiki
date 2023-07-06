@@ -9,7 +9,7 @@ xml - https://apps.des.qld.gov.au/air-quality/xml/feed.php?category=1&region=ALL
 
 > notes
 
-**The old adapter uses the `xml` endpoint and is getting spotty data and missing station(s)**
+*The old adapter uses the `xml` endpoint and is getting spotty data and missing station(s)*
 
 ### Website
 <img width="1504" alt="Screenshot 2023-07-06 at 2 13 21 PM" src="https://github.com/openaq/openaq-fetch/assets/67290377/b3923afc-1332-4ac0-8f12-8475bb39a11a">
