@@ -6,7 +6,7 @@ data - http://data.spartan-network.org/GroupedBySite/
 website - https://www.spartan-network.org/
 > notes
 
-*Data is not realtime*
+*High quality pm25 measurements. Data is not realtime*
 
 ### Website
 <img width="1682" alt="Screenshot 2023-07-17 at 1 49 31 PM" src="https://github.com/openaq/openaq-fetch/assets/67290377/3b0a7d6c-df29-46cf-96b7-bc391612a505">
@@ -22,7 +22,7 @@ website - https://www.spartan-network.org/
 - pm25
 
 ### Data structure
-Each [folder name](http://data.spartan-network.org/GroupedBySite/) corresponds to a different station. The name of the folder is used as a slug to grab the desired csv file as 
+Each [folder name](http://data.spartan-network.org/GroupedBySite/) corresponds to a different station. The name of the folder is used as a slug to grab the desired csv file in said folder as: 
 ```
 csvUrl = url + `${slug}/TimeResPM25_HourlyEstPM25_${slug}.csv`
 ```
