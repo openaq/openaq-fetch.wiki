@@ -68,7 +68,7 @@ const translation = {
 ### Measurements
 >notes:
 *below is the info to use their API. While robust, rate limiting prevents pulling data from the whole platform at once. To get the data we can build a url like this:  https://soramame.env.go.jp/data/sokutei/NoudoTime/${station_id}/today.csv?_=${timestampInMilliseconds} 
-for example: https://soramame.env.go.jp/data/sokutei/NoudoTime/12481050/today.csv?_=1690221225436*
+for example: https://soramame.env.go.jp/data/sokutei/NoudoTime/12481050/today.csv?_=1690221225436 zero padded station IDs must be preserved ! for example https://soramame.env.go.jp/data/sokutei/NoudoTime/01101520/today.csv?_=1690232574986*
 
 Measurements are available at the ```data_search```. Measurements can be filtered to the year/month level, with start date (```Start_YM```) and end date (```End_YM```) query parameters
 
