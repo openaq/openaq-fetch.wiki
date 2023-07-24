@@ -32,8 +32,10 @@ https://soramame.env.go.jp/station
 
 ## Stations 
 *use today's date in the url*
-contains coordinates, ~~needs translation
+
+contains coordinates
 https://soramame.env.go.jp/data/map/kyokuNoudo/2022/09/28/01.csv
+
 Translated csv can be found here:
 https://drive.google.com/drive/folders/1FzqXcdSYCzud9RsbGMSrtGNQBi3yeNtz?usp=sharing
 
