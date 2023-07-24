@@ -25,12 +25,13 @@ https://soramame-env-go-jp.translate.goog/apiManual?_x_tr_sl=auto&_x_tr_tl=en&_x
 ### api manual
 https://soramame.env.go.jp/apiManual/apiPage3/api-3-2-1#api-3-1-2
 
-### station list
+### station list on website
 
 https://soramame.env.go.jp/station
 
 
-## Locations list
+## Stations 
+*use today's date in the url*
 contains coordinates, ~~needs translation
 https://soramame.env.go.jp/data/map/kyokuNoudo/2022/09/28/01.csv
 Translated csv can be found here:
@@ -63,7 +64,8 @@ const translation = {
 ## API
 
 ### Measurements
-
+>notes
+>*below is the info to use their API. While robust, rate limiting prevents pulling data from the whole platform at once. To get the data we can build a url like this:  https://soramame.env.go.jp/data/sokutei/NoudoTime/${station_id}/today.csv?_=*
 Measurements are available at the ```data_search```. Measurements can be filtered to the year/month level, with start date (```Start_YM```) and end date (```End_YM```) query parameters
 
 URL:
