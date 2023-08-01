@@ -78,8 +78,11 @@ https://soramame.env.go.jp/soramame/api/data_search
 ```
 ![japanair1](https://user-images.githubusercontent.com/67290377/200673558-955f69ed-023b-4140-8ee5-2b513693a085.png)
 
+### Date and times
+https://soramame.env.go.jp/guide/guidePage4/guide-4-4
+Times are reported as 1-24hrs, where 1 would represent data from 0:00 to 0:59
 
-Query Parameters
+### Query Parameters
 
 * ```Start_YM``` - Starting Year/Month string in format YYYYMM (e.g. 202208) 
 
