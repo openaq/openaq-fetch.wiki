@@ -83,7 +83,7 @@ https://soramame.env.go.jp/soramame/api/data_search
 https://soramame.env.go.jp/guide/guidePage4/guide-4-4
 
 >Important!
-Times are reported as 1-24hrs, where 1 would represent data from 0:00 to 0:59
+Times are reported as 1-24hrs, using time-ending i.e. 1 would represent data from 0:00 to 0:59
 
 ### Query Parameters
 
