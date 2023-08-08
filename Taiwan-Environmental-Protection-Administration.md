@@ -10,6 +10,7 @@
 
 ## Pollutants and units
 - pm25 ug/m3
+[/aqx_p_02](https://data.epa.gov.tw/swagger/en/#/air/get_aqx_p_02)
 - pm10 ug/m3
 - o3 ppb
 - so2 ppb
@@ -21,6 +22,7 @@
 - [station coords and IDs](https://data.epa.gov.tw/api/v2/aqx_p_07?${<your-api-key>})
 - [hourly data](https://data.epa.gov.tw/api/v2/aqx_p_13?${<your-api-key>})
 - [station map](https://airtw.epa.gov.tw/CHT/EnvMonitoring/Central/article_station.aspx)
+- [api terms](https://data.epa.gov.tw/api-term) says user with an api key can make 5000 requests a day
 
 ## Issue reference
 #763
