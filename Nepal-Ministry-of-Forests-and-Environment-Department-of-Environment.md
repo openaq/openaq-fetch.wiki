@@ -20,7 +20,7 @@ The website dashboards are powered by an API: https://pollution.gov.np/gss/api/ 
 
 #### https://pollution.gov.np/gss/api/station/{station_id}/data-series
 
-Providers information on the parameters measured by station
+Provides information on the parameters measured by station
 
 
 ##### path params
