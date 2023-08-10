@@ -11,14 +11,28 @@
 - Data frequency: hourly *Updates daily*
 - Historical data access: 1 year
 
-## Pollutants and units
-- pm25 ug/m3
-[/aqx_p_02](https://data.epa.gov.tw/swagger/en/#/air/get_aqx_p_02)
-- pm10 ug/m3
-- o3 ppb
-- so2 ppb
-- no2 ppb
-- co ppm
+## Pollutants and units 
+
+- 'NOx', 'ppb', 
+- 'RAINFALL', 'mm', 
+- 'RH', '%', 
+- 'PM10', 'μg/m3', 
+- 'AMB_TEMP', '℃', 
+- 'THC', 'ppm', 
+- 'CO', 'ppm', 
+- 'CH4', 'ppm', 
+- 'WIND_SPEED', 'm/sec', 
+- 'WIND_DIREC', 'degrees', 
+- 'SO2', 'ppb', 
+- 'PM2.5', 'μg/m3', 
+- 'NO2', 'ppb', 
+- 'WD_HR', 'degrees', 
+- 'NMHC', 'ppm', 
+- 'NO', 'ppb', 
+- 'O3', 'ppb', 
+- 'PRESSURE', 'hPa', 
+- 'WS_HR', 'm/sec', 
+- 'RAIN_INT', '㎜'
 
 ## Data urls
 - [swagger docs](https://data.epa.gov.tw/swagger/en/) *needs API Key*
