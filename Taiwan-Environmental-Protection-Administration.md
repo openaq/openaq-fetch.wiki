@@ -8,7 +8,7 @@
 <img width="1764" alt="Screenshot 2022-12-14 at 6 22 08 PM" src="https://user-images.githubusercontent.com/67290377/207743670-2d045ce6-f87e-4964-8917-27789207e300.png">
 
 ## Resolution
-- Data frequency: hourly *Updates daily*
+- Data frequency: hourly / daily
 - Historical data access: 1 year
 
 ## Pollutants and units 
