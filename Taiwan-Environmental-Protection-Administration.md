@@ -2,7 +2,7 @@
 *important* Aug '23 api changes from " https://data.epa.gov.tw/ " to " https://data.moenv.gov.tw/ *UPDATE*
 
 # Overview
-78 Stations
+85 Stations
 
 *Data is reported hourly, with the latest measurements coming from 2 urls that aggregate the municipal and non-municipal stations.*
 [](https://airtw.epa.gov.tw/ENG/default.aspx)
