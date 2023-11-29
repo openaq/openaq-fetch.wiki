@@ -43,6 +43,7 @@
 - [hourly data](https://data.epa.gov.tw/api/v2/aqx_p_13?${<your-api-key>})
 - [station map](https://airtw.epa.gov.tw/CHT/EnvMonitoring/Central/article_station.aspx)
 - [api terms](https://data.epa.gov.tw/api-term) says user with an api key can make 5000 requests a day
+- [stations endpoint](https://airtw.moenv.gov.tw/gis_ajax.aspx?Type=GetAQInfo&Layer=EPA&QueryTime=2023/11/28%2009:00:00)
 
 *ALL LATEST DATA*
 
