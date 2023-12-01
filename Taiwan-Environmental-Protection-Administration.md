@@ -1,10 +1,9 @@
->notes:
-*important* Aug '23 api changes from " https://data.epa.gov.tw/ " to " https://data.moenv.gov.tw/ *UPDATE*
 
 # Overview
 85 Stations
 
-*Data is reported hourly, with the latest measurements coming from 2 urls that aggregate the municipal and non-municipal stations.*
+Currently, our fetch measurement objects are created by requesting the values for each station (https://airtw.moenv.gov.tw/json/airlist/airlist_{station_number}_{yyyyMMddHH}.json) and joining the measurements to the station objects from the stations endpoint (https://airtw.moenv.gov.tw/gis_ajax.aspx?Type=GetAQInfo&Layer=EPA&QueryTime=2023/11/28%2009:00:00) on key 'sitename', and then breaking out new objects for each parameter from the combined objects.
+
 [](https://airtw.epa.gov.tw/ENG/default.aspx)
 <img width="1528" alt="Screenshot 2022-12-14 at 5 17 05 PM" src="https://user-images.githubusercontent.com/67290377/207736058-2df369e2-7635-4367-ab32-a4c90bdaaf8d.png">
 [site](https://data.epa.gov.tw/en)
@@ -38,20 +37,21 @@
 - 'RAIN_INT', '㎜'
 
 ## Data urls
-- [swagger docs](https://data.epa.gov.tw/swagger/en/) *needs API Key*
-- [station coords and IDs](https://data.epa.gov.tw/api/v2/aqx_p_07?${<your-api-key>})
-- [hourly data](https://data.epa.gov.tw/api/v2/aqx_p_13?${<your-api-key>})
-- [station map](https://airtw.epa.gov.tw/CHT/EnvMonitoring/Central/article_station.aspx)
-- [api terms](https://data.epa.gov.tw/api-term) says user with an api key can make 5000 requests a day
+- [swagger docs](https://data.moenv.gov.tw/swagger/en/) *needs API Key*
+- [station coords and IDs](https://data.moenv.gov.tw/api/v2/aqx_p_07?${<your-api-key>})
+- [hourly data](https://data.moenv.gov.tw/api/v2/aqx_p_13?${<your-api-key>})
+- [station map](https://airtw.moenv.gov.tw/CHT/EnvMonitoring/Central/article_station.aspx)
+- [api terms](https://airtw.moenv.gov.tw/api-term) says user with an api key can make 5000 requests a day
+- measurements https://airtw.moenv.gov.tw/json/airlist/airlist_{station_number}_{yyyyMMddHH}.json
 - [stations endpoint](https://airtw.moenv.gov.tw/gis_ajax.aspx?Type=GetAQInfo&Layer=EPA&QueryTime=2023/11/28%2009:00:00)
 
-*ALL LATEST DATA*
+*API DATA*
 
-*municipal*
+- *municipal*
 
 https://data.epa.gov.tw/api/v2/aqx_p_133?api_key=<api key>
 
-*non-municipal*
+- *non-municipal*
 
 https://data.epa.gov.tw/api/v2/aqx_p_134?api_key=<api key>
 
