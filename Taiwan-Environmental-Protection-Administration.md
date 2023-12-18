@@ -2,7 +2,7 @@
 # Overview
 85 Stations
 
-Currently, our fetch measurement objects are created by requesting the values for each station (https://airtw.moenv.gov.tw/json/airlist/airlist_{station_number}_{yyyyMMddHH}.json) and joining the measurements to the station objects from the stations endpoint (https://airtw.moenv.gov.tw/gis_ajax.aspx?Type=GetAQInfo&Layer=EPA&QueryTime=2023/11/28%2009:00:00) on key 'sitename', and then breaking out new objects for each parameter from the combined objects.
+Currently, our measurement objects are created by requesting the values for each station (https://airtw.moenv.gov.tw/json/airlist/airlist_{station_number}_{yyyyMMddHH}.json) and joining the measurements to the station objects from the stations endpoint (https://airtw.moenv.gov.tw/gis_ajax.aspx?Type=GetAQInfo&Layer=EPA&QueryTime=2023/11/28%2009:00:00) on key 'sitename', and then breaking out new objects for each parameter from the combined objects.
 
 [](https://airtw.epa.gov.tw/ENG/default.aspx)
 <img width="1528" alt="Screenshot 2022-12-14 at 5 17 05 PM" src="https://user-images.githubusercontent.com/67290377/207736058-2df369e2-7635-4367-ab32-a4c90bdaaf8d.png">
