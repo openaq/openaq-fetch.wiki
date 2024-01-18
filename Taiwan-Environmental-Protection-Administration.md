@@ -10,16 +10,111 @@ https://airtw.moenv.gov.tw/
 
 As of November 2023, there are 85 active stations reporting air quality and other meteorological data ([station map](https://airtw.moenv.gov.tw/CHT/EnvMonitoring/Central/article_station.aspx)). 
 
-Currently, data can be obtained are by requesting the measurements for each station using the station ID:  
+Currently, data can be obtained by requesting the measurements for each station using the station ID in the following format:  
 https://airtw.moenv.gov.tw/json/airlist/airlist_{station_id}_{yyyyMMddHH}.json  
 
-We can then join that measurement object to the appropriate station object from the stations endpoint to get the station name and location information:  
+We can then join that measurement object to the appropriate station object from the stations endpoint to get the station name and location information. All of the stations with their coordinates can be found here:  
 https://airtw.moenv.gov.tw/gis_ajax.aspx?Type=GetAQInfo&Layer=EPA&QueryTime=yyyy/MM/DD%20hh:mm:ss  
 
+### Data Endpoint Discovery and Usage 
+
+The above endpoints were identified through an analysis of network traffic and API calls made by the Taiwan EPA’s web interface. These endpoints are used internally by the website to fetch real-time air quality measurements and station information, respectively.
+
+### URL Construction
+
+The URL for data fetching requires both the station ID and a timestamp in the ‘yyyyMMddHH’ format, using this timestamp to request the latest data. The station ID corresponds to one of the 85 active monitoring stations.
+
+### Joining Data
+
+To combine the measurements and the station data, a 2 step process is used:
+Fetch the measurements for a given station ID and timestamp.
+Fetch the station details and join this with the measurement using the station ID.
+Example data:
+
+```js
+// measurement
+'136': {
+    date: '2024/01/17 00:00',
+    county: '彰化縣',
+    sitename: '大城',
+    sitetype: '其它站',
+    AQI: '38',
+    AVPM25: '7.4',
+    PM25_FIX: '5',
+    AVPM10: '29',
+    PM10_FIX: '28',
+    AVO3: '41',
+    O3_FIX: '31.4',
+    AVCO: '0.10',
+    CO_FIX: '0.19',
+    SO2_FIX: '0.3',
+    NO2_FIX: '4.5',
+    POLLUTANT: '',
+    AVSO2: '0'
+  }
+```
+
+```js
+// station
+  {
+    SiteID: '136',
+    SiteName: '大城',
+    AQI: '79',
+    ViewName: '大城',
+    AreaName: '中部空品區',
+    AreaID: '3',
+    COUNTY_Eng: 'Changhua',
+    POLLUTANT: '細懸浮微粒',
+    SiteAddres: '彰化縣大城鄉西厝路98號',
+    TWD97_Lon: 120.26964167,
+    TWD97_Lat: 23.85493056,
+    SiteType: '其它站',
+    SiteType2: '中央政府',
+    siteowner: ''
+  }
+```
+
+```js
+// combined
+'136': {
+    date: '2024/01/17 00:00',
+    county: '彰化縣',
+    sitename: '大城',
+    sitetype: '其它站',
+    AQI: '79',
+    AVPM25: '7.4',
+    PM25_FIX: '5',
+    AVPM10: '29',
+    PM10_FIX: '28',
+    AVO3: '41',
+    O3_FIX: '31.4',
+    AVCO: '0.10',
+    CO_FIX: '0.19',
+    SO2_FIX: '0.3',
+    NO2_FIX: '4.5',
+    POLLUTANT: '細懸浮微粒',
+    AVSO2: '0',
+    SiteID: '136',
+    SiteName: '大城',
+    ViewName: '大城',
+    AreaName: '中部空品區',
+    AreaID: '3',
+    COUNTY_Eng: 'Changhua',
+    SiteAddres: '彰化縣大城鄉西厝路98號',
+    TWD97_Lon: 120.26964167,
+    TWD97_Lat: 23.85493056,
+    SiteType: '其它站',
+    SiteType2: '中央政府',
+    siteowner: ''
+  }
+```
 
 ## Resolution
 - Data frequency: hourly / daily
+	- API provides hourly and daily values (not currently used)
+	- Internal API calls provide hourly real-time data (currently used)
 - Historical data access: 1 year
+	- Via API
 
 
 ## Pollutants and Meteorological Parameters 
@@ -55,7 +150,7 @@ https://airtw.moenv.gov.tw/gis_ajax.aspx?Type=GetAQInfo&Layer=EPA&QueryTime=yyyy
 | Rain Intensity         | RAIN_INT     | mm      |
 
 ## URL Reference
->The API is not being utilized currently as we were unable to obtain an API key
+>The official API is not being utilized currently as we were unable to obtain an API key. These URLs are not currently utilized but may become useful if an API key is obtained, in which case our current fetch adapter would likely become deprecated.
 - swagger docs -> *needs API Key*  
 https://data.moenv.gov.tw/swagger/en/
 - station coordinates and IDs  
@@ -68,6 +163,7 @@ https://airtw.moenv.gov.tw/CHT/EnvMonitoring/Central/article_station.aspx
 https://airtw.moenv.gov.tw/api-term
 
 *API DATA*
+These two API endpoints make available data from municipal or non-municipal stations. Both sets would need to be accessed to get the full dataset. *API key needed*
 - *municipal:*  
 https://data.epa.gov.tw/api/v2/aqx_p_133?api_key=<api key>  
 
@@ -75,9 +171,20 @@ https://data.epa.gov.tw/api/v2/aqx_p_133?api_key=<api key>
 https://data.epa.gov.tw/api/v2/aqx_p_134?api_key=<api key>  
 
 
-## Terms of Use
-CC license terms 4.0 (CC BY 4.0)  
-https://www.moenv.gov.tw/Page/7CED63B63DB9E5DF
+## License
+There are a few licenses mentioned on the site:  
+https://data.gov.tw/licenses
+- CC BY 4.0
+- CC BY 4.0-SA
+- CC0
+- OFL (Open font license)  
+
+https://data.gov.tw/license
+- OGL (Open Government Data License)
+
+However, the Ministry of Environment specifically mentions the OGL here:
+https://data.moenv.gov.tw/en/data-regulations
 
 ## Other considerations
 We should continue to reach out in hopes of obtaining an API key from the Taiwan Environmental Protection Administration
+
