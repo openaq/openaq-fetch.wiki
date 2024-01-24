@@ -115,7 +115,8 @@ Example data:
 	- Internal API calls provide hourly real-time data (currently used)
 - Historical data access: 1 year
 	- Via API
-
+- Time recording: end of hour (time-ending)
+        - Inferred by seeing data reported shortly after the turn of the hour
 
 ## Pollutants and Meteorological Parameters 
 
